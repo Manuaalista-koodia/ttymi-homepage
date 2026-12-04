@@ -42,7 +42,7 @@ const AboutPage = () => {
             <div className={styles.about__info}>
               <h1 className={styles.about__content__title}>MIKÄ IHMEEN TTYMI?</h1>
               <p className={styles.about__content__text}>
-                TTYMI ry on Hervannasta lähtöinen opiskelijakerho. TTYMI on mukana tekemässä Tamperelaista opiskelija
+                TTYMI ry on Hervannasta lähtöisin oleva opiskelijakerho. TTYMI on mukana tekemässä Tamperelaista opiskelija
                 yhteisöä mm. järjestämällä erilaisia tapahtumia. Ydintoimintaamme onkin kaikille avoimien Teekkarivisan
                 järjestäminen. TTYMI osallistuu ahkerasti myös ylioppilaskunnan ja teekkariyhdistyksen tapahtumiin,
                 kuten erilaisiin rastikierroksiin ja tietenkin Wappuun! Teemme toimintaamme rennolla otteella ja pilke
